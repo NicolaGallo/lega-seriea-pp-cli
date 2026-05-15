@@ -1,6 +1,6 @@
 # Lega Serie A CLI
 
-**Every Serie A stat, live score, and advanced metric from the official source — no API key required.**
+**Every Serie A stat powered by Deltatre Sport Data Platform provides live score, and advanced metric from the official source — no API key required.**
 
 `lega-seriea-pp-cli` talks directly to the same Deltatre Sport Data Platform that powers legaseriea.it — 86 endpoints, zero authentication. Get live scores, standings, player stats, match formations, VAR decisions, and tournament simulations in one CLI with offline caching and agent-native JSON output.
 
@@ -51,6 +51,10 @@ Once loaded, ask Claude in natural language:
 - _"prossimi match di serie a con orari"_
 
 Claude runs the right command automatically with `--agent` and returns the answer.
+
+![Claude Code skill invocation](img/image_1.png)
+
+![Serie A standings — Giornata 36, 2025/26](img/image_2.png)
 
 ### MCP server (advanced)
 
