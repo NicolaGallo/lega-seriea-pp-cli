@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"strings"
 
-	"lega-seriea-pp-cli/internal/cliutil"
+	"github.com/NicolaGallo/lega-seriea-pp-cli/internal/cliutil"
 
 	"github.com/spf13/cobra"
 )

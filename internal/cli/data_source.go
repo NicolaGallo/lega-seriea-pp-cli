@@ -15,8 +15,8 @@ import (
 	"strings"
 	"time"
 
-	"lega-seriea-pp-cli/internal/client"
-	"lega-seriea-pp-cli/internal/store"
+	"github.com/NicolaGallo/lega-seriea-pp-cli/internal/client"
+	"github.com/NicolaGallo/lega-seriea-pp-cli/internal/store"
 )
 
 // isNetworkError returns true for errors caused by network connectivity issues

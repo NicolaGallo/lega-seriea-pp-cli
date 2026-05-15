@@ -12,11 +12,11 @@ import (
 	"strings"
 	"time"
 
-	"lega-seriea-pp-cli/internal/cli"
-	"lega-seriea-pp-cli/internal/client"
-	"lega-seriea-pp-cli/internal/config"
-	"lega-seriea-pp-cli/internal/mcp/cobratree"
-	"lega-seriea-pp-cli/internal/store"
+	"github.com/NicolaGallo/lega-seriea-pp-cli/internal/cli"
+	"github.com/NicolaGallo/lega-seriea-pp-cli/internal/client"
+	"github.com/NicolaGallo/lega-seriea-pp-cli/internal/config"
+	"github.com/NicolaGallo/lega-seriea-pp-cli/internal/mcp/cobratree"
+	"github.com/NicolaGallo/lega-seriea-pp-cli/internal/store"
 	mcplib "github.com/mark3labs/mcp-go/mcp"
 	"github.com/mark3labs/mcp-go/server"
 )

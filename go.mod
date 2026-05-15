@@ -1,4 +1,4 @@
-module lega-seriea-pp-cli
+module github.com/NicolaGallo/lega-seriea-pp-cli
 
 go 1.26.3
 

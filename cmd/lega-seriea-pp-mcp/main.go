@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"os"
 
-	mcptools "lega-seriea-pp-cli/internal/mcp"
+	mcptools "github.com/NicolaGallo/lega-seriea-pp-cli/internal/mcp"
 	"github.com/mark3labs/mcp-go/server"
 )
 

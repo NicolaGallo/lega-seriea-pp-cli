@@ -4,7 +4,7 @@
 package cli
 
 import (
-	"lega-seriea-pp-cli/internal/store"
+	"github.com/NicolaGallo/lega-seriea-pp-cli/internal/store"
 	"encoding/json"
 	"fmt"
 	"github.com/spf13/cobra"

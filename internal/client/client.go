@@ -6,8 +6,8 @@ package client
 import (
 	"bytes"
 	"crypto/sha256"
-	"lega-seriea-pp-cli/internal/cliutil"
-	"lega-seriea-pp-cli/internal/config"
+	"github.com/NicolaGallo/lega-seriea-pp-cli/internal/cliutil"
+	"github.com/NicolaGallo/lega-seriea-pp-cli/internal/config"
 	"encoding/hex"
 	"encoding/json"
 	"fmt"
@@ -276,7 +276,7 @@ func (c *Client) do(method, path string, params map[string]string, body any, hea
 			req.Header.Set(k, v)
 		}
 		if req.Header.Get("User-Agent") == "" {
-			req.Header.Set("User-Agent", "lega-seriea-pp-cli/1.0")
+			req.Header.Set("User-Agent", "github.com/NicolaGallo/lega-seriea-pp-cli/1.0")
 		}
 		// Go's net/http omits Accept by default; browsers, curl, and other
 		// stdlibs always send it. Fingerprint-checking WAFs (Imperva, Akamai,

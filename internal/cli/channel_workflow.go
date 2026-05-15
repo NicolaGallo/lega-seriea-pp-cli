@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"time"
 
-	"lega-seriea-pp-cli/internal/store"
+	"github.com/NicolaGallo/lega-seriea-pp-cli/internal/store"
 	"github.com/spf13/cobra"
 )
 

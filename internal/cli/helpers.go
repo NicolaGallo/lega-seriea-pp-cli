@@ -5,7 +5,7 @@ package cli
 
 import (
 	"bytes"
-	"lega-seriea-pp-cli/internal/client"
+	"github.com/NicolaGallo/lega-seriea-pp-cli/internal/client"
 	"encoding/json"
 	"errors"
 	"fmt"
