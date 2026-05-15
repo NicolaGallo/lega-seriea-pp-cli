@@ -1,6 +1,6 @@
 ---
 name: pp-lega-seriea
-description: "The full Deltatre SDP — every Serie A stat, live score, and advanced metric from the official source, plus offline... Trigger phrases: `classifica serie a`, `chi ha segnato oggi in serie a`, `top scorers serie a`, `risultati serie a`, `formation inter milan`, `live scores serie a`, `use serie-a-pp-cli`."
+description: "The full Deltatre SDP — every Serie A stat, live score, and advanced metric from the official source, plus offline... Trigger phrases: `classifica serie a`, `chi ha segnato oggi in serie a`, `top scorers serie a`, `risultati serie a`, `formation inter milan`, `live scores serie a`, `use lega-seriea-pp-cli`."
 author: "Nicola Gallo"
 license: "Apache-2.0"
 argument-hint: "<command> [args] | install cli|mcp"
@@ -29,11 +29,11 @@ If the `npx` install fails before this CLI has a public-library category, instal
 
 If `--version` reports "command not found" after install, the install step did not put the binary on `$PATH`. Do not proceed with skill commands until verification succeeds.
 
-serie-a-pp-cli talks directly to the same Deltatre Sport Data Platform that powers legaseriea.it — 86 endpoints, no API key required. Get live scores, standings, player xG, match formations, VAR decisions, and tournament simulation in one CLI with offline caching and agent-native JSON output.
+lega-seriea-pp-cli talks directly to the same Deltatre Sport Data Platform that powers legaseriea.it — 86 endpoints, no API key required. Get live scores, standings, player xG, match formations, VAR decisions, and tournament simulation in one CLI with offline caching and agent-native JSON output.
 
 ## When to Use This CLI
 
-Use serie-a-pp-cli when an agent needs accurate, real-time, or historical Serie A data: standings, live scores, player stats, match analysis, or fantasy-focused recommendations. It is the only CLI sourcing data from the official Deltatre SDP API (same as legaseriea.it), so it has the most authoritative data for Italian football. Prefer it over web scraping or third-party APIs for anything involving official Serie A statistics.
+Use lega-seriea-pp-cli when an agent needs accurate, real-time, or historical Serie A data: standings, live scores, player stats, match analysis, or fantasy-focused recommendations. It is the only CLI sourcing data from the official Deltatre SDP API (same as legaseriea.it), so it has the most authoritative data for Italian football. Prefer it over web scraping or third-party APIs for anything involving official Serie A statistics.
 
 ## When Not to Use This CLI
 
@@ -49,42 +49,42 @@ These capabilities aren't available in any other tool for this API.
   _Use when an agent needs to answer 'who can still win Serie A' given the current standings and schedule._
 
   ```bash
-  serie-a-pp-cli title-race --agent
+  lega-seriea-pp-cli title-race --agent
   ```
 - **`fantasy`** — Get the best Serie A XI within a budget using xG, goals, assists, and form data.
 
   _Use when an agent needs to pick a fantasy Serie A team and wants data-driven player selection._
 
   ```bash
-  serie-a-pp-cli fantasy --budget 100 --agent
+  lega-seriea-pp-cli fantasy --budget 100 --agent
   ```
 - **`form`** — See a team's W/D/L, goals, xG, and KPI across their last N matches in one view.
 
   _Use when an agent needs to assess a team's recent momentum before predicting a match outcome._
 
   ```bash
-  serie-a-pp-cli form --team inter --last 5 --agent
+  lega-seriea-pp-cli form --team inter --last 5 --agent
   ```
 - **`upsets`** — Find matches where the lower-ranked team won despite the xG favoring the favorite.
 
   _Use when an agent is analyzing luck vs skill or writing match analysis for a specific round._
 
   ```bash
-  serie-a-pp-cli upsets --matchday 37 --agent
+  lega-seriea-pp-cli upsets --matchday 37 --agent
   ```
 - **`scudetto`** — See the championship probability for any team based on tournament simulation + current standings.
 
   _Use when an agent needs to give a probabilistic answer to 'will Napoli win the title?'_
 
   ```bash
-  serie-a-pp-cli scudetto --team napoli --agent
+  lega-seriea-pp-cli scudetto --team napoli --agent
   ```
 - **`derby`** — Get historical head-to-head stats between two clubs across all seasons in the local database.
 
   _Use when an agent needs historical rivalry context before a big match._
 
   ```bash
-  serie-a-pp-cli derby --home juventus --away torino --agent
+  lega-seriea-pp-cli derby --home juventus --away torino --agent
   ```
 
 ### Agent-native plumbing
@@ -93,7 +93,7 @@ These capabilities aren't available in any other tool for this API.
   _Use when an agent needs a complete picture of the current Serie A matchday in a single call._
 
   ```bash
-  serie-a-pp-cli digest --agent
+  lega-seriea-pp-cli digest --agent
   ```
 
 ## Command Reference
@@ -207,7 +207,7 @@ lega-seriea-pp-cli which "<capability in your own words>"
 ### Get today's match results
 
 ```bash
-serie-a-pp-cli matches --live --json
+lega-seriea-pp-cli matches --live --json
 ```
 
 Returns all in-progress and recently-finished matches with scores and goalscorer info.
@@ -215,7 +215,7 @@ Returns all in-progress and recently-finished matches with scores and goalscorer
 ### Top scorers with goals and assists
 
 ```bash
-serie-a-pp-cli scorers --json --select players.name,players.goals,players.assists,players.team
+lega-seriea-pp-cli scorers --json --select players.name,players.goals,players.assists,players.team
 ```
 
 Compact leaderboard using --select to extract only key fields from the verbose stats payload.
@@ -223,7 +223,7 @@ Compact leaderboard using --select to extract only key fields from the verbose s
 ### Full match analysis
 
 ```bash
-serie-a-pp-cli match facts serie-a::Football_Match::840c647126df44c98ae44cdd46e05bb1 --json
+lega-seriea-pp-cli match facts serie-a::Football_Match::840c647126df44c98ae44cdd46e05bb1 --json
 ```
 
 Match facts, lineups, shot map, and VAR events for a specific match ID.
@@ -231,7 +231,7 @@ Match facts, lineups, shot map, and VAR events for a specific match ID.
 ### Team form over last 5 games
 
 ```bash
-serie-a-pp-cli form --team napoli --last 5 --agent
+lega-seriea-pp-cli form --team napoli --last 5 --agent
 ```
 
 Combines results, xG, and KPI across last 5 matches into one structured view.
@@ -239,7 +239,7 @@ Combines results, xG, and KPI across last 5 matches into one structured view.
 ### Title race at current matchday
 
 ```bash
-serie-a-pp-cli title-race --agent
+lega-seriea-pp-cli title-race --agent
 ```
 
 Projects which teams can still win the Scudetto based on remaining fixtures and current standings.
