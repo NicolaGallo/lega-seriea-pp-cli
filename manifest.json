@@ -1,0 +1,27 @@
+{
+  "manifest_version": "0.3",
+  "name": "lega-seriea-pp-mcp",
+  "display_name": "Deltatre Sport Data",
+  "version": "4.6.1",
+  "description": "Deltatre Sport Data API surface as MCP tools.",
+  "author": {
+    "name": "CLI Printing Press"
+  },
+  "license": "Apache-2.0",
+  "server": {
+    "type": "binary",
+    "entry_point": "bin/lega-seriea-pp-mcp",
+    "mcp_config": {
+      "command": "${__dirname}/bin/lega-seriea-pp-mcp",
+      "args": []
+    }
+  },
+  "compatibility": {
+    "claude_desktop": ">=1.0.0",
+    "platforms": [
+      "darwin",
+      "linux",
+      "win32"
+    ]
+  }
+}

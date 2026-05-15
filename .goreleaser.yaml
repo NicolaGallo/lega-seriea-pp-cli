@@ -1,0 +1,51 @@
+version: 2
+project_name: lega-seriea-pp-cli
+changelog:
+  disable: true
+builds:
+  - id: lega-seriea-pp-cli
+    main: ./cmd/lega-seriea-pp-cli
+    binary: lega-seriea-pp-cli
+    env:
+      - CGO_ENABLED=0
+    ldflags:
+      - -s -w -X lega-seriea-pp-cli/internal/cli.version={{ .Version }}
+    targets:
+      - darwin_amd64
+      - darwin_arm64
+      - linux_amd64
+      - linux_arm64
+      - windows_amd64
+      - windows_arm64
+  - id: lega-seriea-pp-mcp
+    main: ./cmd/lega-seriea-pp-mcp
+    binary: lega-seriea-pp-mcp
+    env:
+      - CGO_ENABLED=0
+    ldflags:
+      - -s -w
+    targets:
+      - darwin_amd64
+      - darwin_arm64
+      - linux_amd64
+      - linux_arm64
+      - windows_amd64
+      - windows_arm64
+archives:
+  - formats: [tar.gz]
+    name_template: "{{ .ProjectName }}_{{ .Version }}_{{ .Os }}_{{ .Arch }}"
+    format_overrides:
+      - goos: windows
+        formats: [zip]
+checksum:
+  name_template: checksums.txt
+brews:
+  - name: lega-seriea-pp-cli
+    repository:
+      owner: nicola-gallo
+      name: homebrew-tap
+    homepage: "https://github.com/NicolaGallo/lega-seriea-pp-cli"
+    description: "The full Deltatre SDP — every Serie A stat, live score, and advanced metric from the official source, plus offline..."
+    install: |
+      bin.install "lega-seriea-pp-cli"
+      bin.install "lega-seriea-pp-mcp"

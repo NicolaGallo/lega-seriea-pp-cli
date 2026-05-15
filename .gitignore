@@ -1,0 +1,31 @@
+# Compiled binaries
+lega-seriea-pp-cli
+lega-serie-a-pp-cli
+deltatre-sport-data-pp-cli
+pp-lega-seriea
+
+# GoReleaser dist output
+dist/
+
+# Build artifacts
+build/stage/
+build/*.mcpb
+
+# Go tool cache
+vendor/
+
+# Test output
+*.test
+*.out
+coverage.html
+coverage.txt
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.idea/
+.vscode/
+*.swp
+*.swo

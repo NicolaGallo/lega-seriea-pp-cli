@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-05-14T14:48:57.009780907Z",
+  "printing_press_version": "4.6.1",
+  "api_name": "deltatre-sport-data",
+  "display_name": "Deltatre Sport Data",
+  "cli_name": "lega-seriea-pp-cli",
+  "owner": "nicola-gallo",
+  "printer_name": "Nicola Gallo",
+  "spec_path": "/home/enicgal/printing-press/.runstate/ppress-c5ede613/runs/20260514-163402/lega-serie-a-spec.json",
+  "spec_format": "openapi3",
+  "spec_checksum": "sha256:9d4ccd1cae6de10782835b025f5afe9cd032f87f5429ac25069ae21e8a0c741a",
+  "run_id": "20260514-163402",
+  "mcp_binary": "lega-seriea-pp-mcp",
+  "mcp_tool_count": 86,
+  "mcp_public_tool_count": 86,
+  "mcp_ready": "full",
+  "api_version": "1.0",
+  "auth_type": "none",
+  "novel_features": [
+    {
+      "name": "Title Race Calculator",
+      "command": "title-race",
+      "description": "See which teams can still win the Scudetto and how many points they need."
+    },
+    {
+      "name": "Fantasy Optimizer",
+      "command": "fantasy",
+      "description": "Get the best Serie A XI within a budget using xG, goals, assists, and form data."
+    },
+    {
+      "name": "Form Radar",
+      "command": "form",
+      "description": "See a team's W/D/L, goals, xG, and KPI across their last N matches in one view."
+    },
+    {
+      "name": "Upset Detector",
+      "command": "upsets",
+      "description": "Find matches where the lower-ranked team won despite the xG favoring the favorite."
+    },
+    {
+      "name": "Daily Digest",
+      "command": "digest",
+      "description": "Get a one-command summary of everything that happened in Serie A today: results, scorers, standings changes, VAR events."
+    },
+    {
+      "name": "Scudetto Probability",
+      "command": "scudetto",
+      "description": "See the championship probability for any team based on tournament simulation + current standings."
+    },
+    {
+      "name": "Derby Tracker",
+      "command": "derby",
+      "description": "Get historical head-to-head stats between two clubs across all seasons in the local database."
+    }
+  ]
+}
