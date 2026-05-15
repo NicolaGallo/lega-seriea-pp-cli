@@ -32,17 +32,15 @@ lega-seriea-pp-cli doctor
 
 ## Use with Claude Code
 
-The fastest way to use this CLI from Claude Code is to load the `SKILL.md` — Claude then drives the CLI directly with `--agent`, no MCP server needed.
+Install the skill and agents with one command:
 
 ```bash
-# Clone the repo
-git clone https://github.com/NicolaGallo/lega-seriea-pp-cli
-
-# In Claude Code, reference the skill from your CLAUDE.md:
-# @lega-seriea-pp-cli/SKILL.md
+curl -fsSL https://raw.githubusercontent.com/NicolaGallo/pp-ilga11o-marketplace/main/install.sh | bash
 ```
 
-Once loaded, ask Claude in natural language:
+This installs the `pp-lega-seriea` skill and four agents (`serie-a-analyst`, `serie-a-scout`, `serie-a-reporter`, `serie-a-predictor`) via [pp-ilga11o-marketplace](https://github.com/NicolaGallo/pp-ilga11o-marketplace). Requires Node ≥18.
+
+Once installed, ask Claude in natural language:
 
 - _"classifica serie a"_
 - _"chi può ancora vincere lo scudetto?"_
