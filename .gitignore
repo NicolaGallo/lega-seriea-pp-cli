@@ -1,8 +1,8 @@
-# Compiled binaries
-lega-seriea-pp-cli
-lega-serie-a-pp-cli
-deltatre-sport-data-pp-cli
-pp-lega-seriea
+# Compiled binaries (root-level only, not subdirectories like cmd/)
+/lega-seriea-pp-cli
+/lega-serie-a-pp-cli
+/deltatre-sport-data-pp-cli
+/pp-lega-seriea
 
 # GoReleaser dist output
 dist/
